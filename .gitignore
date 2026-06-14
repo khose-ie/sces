@@ -65,6 +65,7 @@
 *.elf
 *.exe
 *.hex
+*.i*86
 *.img
 *.imx
 *.out
@@ -130,6 +131,9 @@ build/
 #
 # Keil MDK-ARM Files
 #
+DebugConfig/
+Listings/
+Objects/
 *.bak
 *.htm
 *.log
@@ -137,9 +141,6 @@ build/
 *.scvd
 *.uvguix
 *.uvguix.*
-DebugConfig/
-Listings/
-Objects/
 
 #
 # RUST target files
